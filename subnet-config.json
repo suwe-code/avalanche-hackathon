@@ -1,0 +1,48 @@
+{
+  "name": "mySubnet",
+  "vm": "subnet-evm",
+  "genesis": {
+    "config": {
+      "chainId": 12233,
+      "blockTime": 3,
+      "gasLimit": 150000000,
+      "minGasPrice": 1000000
+    },
+    "predeployContracts": [
+      {
+        "name": "ERC20PresetMinterPauser",
+        "bytecode": "0x608060405234801561000f575f5ff....", // pre compiled smart contract
+        "constructorArgs": {
+          "name": "geco",
+          "symbol": "GECO"
+        },
+        "address": "0x0000000000000000000000000000000000001000"
+      }
+    ]
+  },
+  "staking": {
+    "validators": [
+      {
+        "nodeID": "NodeID-xxxxxxxxxx01",
+        "weight": 20,
+        "startTime": 1754332200,
+        "endTime": 1755628200,
+        "rewardAddress": "P-abc123..."
+      },
+      {
+        "nodeID": "NodeID-xxxxxxxxxx03",
+        "weight": 20,
+        "startTime": 1754332200,
+        "endTime": 1755628200,
+        "rewardAddress": "P-abc123..."
+      },
+      {
+        "nodeID": "NodeID-xxxxxxxxxx05",
+        "weight": 20,
+        "startTime": 1754332200,
+        "endTime": 1755628200,
+        "rewardAddress": "P-abc123..."
+      }
+    ]
+  }
+}

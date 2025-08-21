@@ -1,0 +1,5 @@
+Command: avalanchego --genesis-file=subnet-config.json --network-id=12233
+STDOUT:
+couldn't load node config: unable to load genesis file: genesis config validation failed: conflicting networkIDs: expected 12233 but config contains 0
+
+------------------------------------------------------------
